@@ -1,0 +1,65 @@
+SIGNATURES = {
+    'jpg': {'ext': '.jpg', 'headers': ['FFD8FF'], 'footers': ['FFD9']},
+    'png': {'ext': '.png', 'headers': ['89504E470D0A1A0A'], 'footers': []},
+    'gif87a': {'ext': '.gif', 'headers': ['474946383761'], 'footers': ['003B']},
+    'gif89a': {'ext': '.gif', 'headers': ['474946383961'], 'footers': ['003B']},
+    'bmp': {'ext': '.bmp', 'headers': ['424D'], 'footers': []},
+    'psd': {'ext': '.psd', 'headers': ['38425053'], 'footers': []},
+    'ai': {'ext': '.ai', 'headers': ['25504446'], 'footers': []},
+    'eps': {'ext': '.eps', 'headers': ['C5D0D3C6'], 'footers': []},
+    'tiff': {'ext': '.tif', 'headers': ['49492A00'], 'footers': []},
+
+    'mp3': {'ext': '.mp3', 'headers': ['494433','FFF3','FFF2'], 'footers': []},
+    'wav': {'ext': '.wav', 'headers': ['52494646'], 'footers': ['57415645']},
+    'flac': {'ext': '.flac', 'headers': ['664C6143'], 'footers': []},
+    'ogg': {'ext': '.ogg', 'headers': ['4F676753'], 'footers': []},
+
+    'avi': {'ext': '.avi', 'headers': ['52494646'], 'footers': ['41564920']},
+    'mp4': {'ext': '.mp4', 'headers': ['00000018667479706D70'], 'footers': []},
+    'mov': {'ext': '.mov', 'headers': ['00000014667479707174'], 'footers': []},
+    'mkv': {'ext': '.mkv', 'headers': ['1A45DFA3'], 'footers': []},
+    'flv': {'ext': '.flv', 'headers': ['464C5601'], 'footers': []},
+
+    'pdf': {'ext': '.pdf', 'headers': ['25504446'], 'footers': ['2525454F46']},
+    'html': {'ext': '.html', 'headers': ['3C21444F4354'], 'footers': ['3E']},
+    'xml': {'ext': '.xml', 'headers': ['3C3F786D6C'], 'footers': ['3E']},
+    'txt': {'ext': '.txt', 'headers': [], 'footers': []},
+    'rtf': {'ext': '.rtf', 'headers': ['7B5C727466'], 'footers': ['7D']},
+ 
+    'zip': {'ext': '.zip', 'headers': ['504B0304'], 'footers': ['504B0506']},
+    'rar': {'ext': '.rar', 'headers': ['526172211A07'], 'footers': ['00000000']},
+    '7z': {'ext': '.7z', 'headers': ['377ABCAF271C'], 'footers': []},
+    'tar': {'ext': '.tar', 'headers': ['7573746172'], 'footers': []},
+    'gz': {'ext': '.gz', 'headers': ['1F8B'], 'footers': []},
+    'bz2': {'ext': '.bz2', 'headers': ['425A68'], 'footers': []},
+    'deb': {'ext': '.deb', 'headers': ['213C617263683E'], 'footers': []},
+    'rpm': {'ext': '.rpm', 'headers': ['EDABEEDB'], 'footers': []},
+    'cab': {'ext': '.cab', 'headers': ['4D534346'], 'footers': []},
+
+    'exe': {'ext': '.exe', 'headers': ['4D5A'], 'footers': []},
+    'msi': {'ext': '.msi', 'headers': ['D0CF11E0A1B11AE1'], 'footers': []},
+    'bat': {'ext': '.bat', 'headers': ['2E7368656C6C'], 'footers': []},
+    'cmd': {'ext': '.cmd', 'headers': ['2E7368656C6C'], 'footers': []},
+    'lnk': {'ext': '.lnk', 'headers': ['4C00000001140200'], 'footers': []},
+    'iso': {'ext': '.iso', 'headers': ['4344303031'], 'footers': []},
+
+    'ttf': {'ext': '.ttf', 'headers': ['00010000'], 'footers': []},
+    'otf': {'ext': '.otf', 'headers': ['4F54544F'], 'footers': []},
+    'woff': {'ext': '.woff', 'headers': ['774F4646'], 'footers': []},
+    'woff2': {'ext': '.woff2', 'headers': ['774F4632'], 'footers': []},
+    'eot': {'ext': '.eot', 'headers': ['4C504345'], 'footers': []},
+
+    'apk': {'ext': '.apk', 'headers': ['504B0304'], 'footers': []},
+    'jar': {'ext': '.jar', 'headers': ['504B0304'], 'footers': []},
+    'class': {'ext': '.class', 'headers': ['CAFEBABE'], 'footers': []},
+
+    'pyc': {'ext': '.pyc', 'headers': ['03F30D0A'], 'footers': []},
+
+    'db': {'ext': '.db', 'headers': ['53514C697465'], 'footers': []},
+    'sqlite': {'ext': '.sqlite', 'headers': ['53514C69746520666F726D6174'], 'footers': []},
+
+    'ps': {'ext': '.ps', 'headers': ['25215053'], 'footers': ['2525454F46']},
+    'swf': {'ext': '.swf', 'headers': ['435753','465753'], 'footers': []},
+    'torrent': {'ext': '.torrent', 'headers': ['643263647466'], 'footers': []},
+    'ics': {'ext': '.ics', 'headers': ['42534F4E'], 'footers': []},
+}
