@@ -31,6 +31,3 @@ git clone https://github.com/Mutasim0Hub/HexDetective.git
 cd HexDetective
 
 pip install -r requirements.txt
-
-## Usage
-python main.py 
